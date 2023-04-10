@@ -1,1 +1,1 @@
-Welcome to the Atenzo wiki!
+https://github.com/Volkanite/ftlogger
